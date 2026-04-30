@@ -1,18 +1,3 @@
-"""
-Restaurant Reservation Agent — Mock Mode
-=========================================
-No API keys needed. Everything is simulated with realistic mock data.
-Just install the dependencies and run.
-
-Setup:
-    pip install anthropic
-    set ANTHROPIC_API_KEY=your_key   (Windows)
-    export ANTHROPIC_API_KEY=your_key  (Mac/Linux)
-
-Run:
-    python restaurant_agent.py
-"""
-
 import json
 import random
 import time
@@ -22,8 +7,6 @@ import os
 
 client = Anthropic()
 MAX_ITERATIONS = 10
-
-os.environ["ANTHROPIC_API_KEY"] = "sk-ant-api03-YOUR-ACTUAL-KEY-HERE"
 
 #THIS IS ALL MOCK
 
